@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VEXOR - Official Apps & About Us</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0d0d0d;
+            color: #f5f5f5;
+            line-height: 1.6;
+        }
+
+        /* Header Section */
+        header {
+            background: linear-gradient(135deg, #660000 0%, #1a0000 100%);
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 2px solid #d4af37;
+        }
+
+        .brand-title {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: 5px;
+            color: #d4af37;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            color: #e0e0e0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* About / Leadership Section */
+        .about-section {
+            background-color: #161616;
+            border: 1px solid #2a2a2a;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            color: #d4af37;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #800000;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .about-text {
+            color: #cccccc;
+            font-size: 1.05rem;
+            max-width: 800px;
+            margin: 0 auto 15px auto;
+        }
+
+        /* Apps Grid */
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .app-card {
+            background-color: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .app-card:hover {
+            transform: translateY(-5px);
+            border-color: #d4af37;
+        }
+
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #800000, #4d0000);
+            border: 2px solid #d4af37;
+            border-radius: 20px;
+            margin: 0 auto 15px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: #d4af37;
+            overflow: hidden;
+        }
+
+        .app-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .app-name {
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .app-desc {
+            font-size: 0.95rem;
+            color: #b3b3b3;
+            margin-bottom: 20px;
+            min-height: 50px;
+        }
+
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(90deg, #b8860b, #d4af37);
+            color: #000000;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 30px;
+            transition: opacity 0.3s ease;
+        }
+
+        .download-btn:hover {
+            opacity: 0.85;
+        }
+
+        .badge {
+            display: inline-block;
+            font-size: 0.75rem;
+            background-color: #800000;
+            color: #fff;
+            padding: 3px 10px;
+            border-radius: 12px;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #111111;
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 50px;
+            border-top: 1px solid #2a2a2a;
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: #d4af37;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="brand-title">VEXOR</div>
+        <p class="tagline">Innovating Everyday Mobile Experiences — Official Portfolio & App Hub</p>
+    </header>
+
+    <div class="container">
+
+        <!-- About & Leadership Section -->
+        <section class="about-section">
+            <h2 class="section-title">About & Leadership</h2>
+            <p class="about-text">
+                <strong>VEXOR</strong> is an independent mobile software brand focused on creating clean, reliable, and user-friendly Android applications. Founded and led by <strong>Kaleemullah</strong>, our mission is to deliver high-quality Islamic, utility, and entertainment apps designed for users worldwide.
+            </p>
+            <p class="about-text" style="color: #d4af37;">
+                Every application listed below is officially owned, developed, and maintained by VEXOR.
+            </p>
+        </section>
+
+        <!-- Applications Showcase -->
+        <section style="text-align: center;">
+            <h2 class="section-title">Our Applications</h2>
+
+            <div class="apps-grid">
+
+                <!-- App 1: Zikr & Dua -->
+                <div class="app-card">
+                    <div class="app-icon">
+                        <!-- اگر آپ کے پاس لوگو کا لنک ہو تو نیچے src میں لگائیں ورنہ یہ ٹیکسٹ دکھائے گا -->
+                        <span>ذکر</span>
+                    </div>
+                    <span class="badge">Islamic App</span>
+                    <h3 class="app-name">Zikr & Dua (ذکر و دعا)</h3>
+                    <p class="app-desc">
+                        Daily Masnoon Duas, Morning & Evening Azkar, Digital Tasbih Counter, and Asma-ul-Husna in a peaceful red & gold theme.
+                    </p>
+                    <!-- یہاں اپنی پلے اسٹور یا APK کا لنک لگائیں -->
+                    <a href="https://play.google.com/store/apps" target="_blank" class="download-btn">Download App</a>
+                </div>
+
+                <!-- App 2: Smart Ledger / Billing -->
+                <div class="app-card">
+                    <div class="app-icon">
+                        <span>📒</span>
+                    </div>
+                    <span class="badge">Business Utility</span>
+                    <h3 class="app-name">Smart AI Ledger</h3>
+                    <p class="app-desc">
+                        Manage customer accounts, inventory, and generate professional invoices easily using simple text messages.
+                    </p>
+                    <a href="https://play.google.com/store/apps" target="_blank" class="download-btn">Download App</a>
+                </div>
+
+                <!-- App 3: Gamified Hub -->
+                <div class="app-card">
+                    <div class="app-icon">
+                        <span>🎮</span>
+                    </div>
+                    <span class="badge">Entertainment</span>
+                    <h3 class="app-name">VEXOR Games Hub</h3>
+                    <p class="app-desc">
+                        Compete on global leaderboards, earn virtual gems, and play exciting mini-games like 8 Ball and Racing.
+                    </p>
+                    <a href="https://play.google.com/store/apps" target="_blank" class="download-btn">Download App</a>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 <strong>VEXOR</strong>. All Rights Reserved.</p>
+        <p>Contact: <a href="mailto:contact@vexorapps.com">contact@vexorapps.com</a></p>
+    </footer>
+
+</body>
+</html>
