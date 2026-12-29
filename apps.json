@@ -4,7 +4,8 @@
     "description": "Official Al-Quran app by VEXOR COMPANY.",
     "url": "https://play.google.com/store/apps/details?id=com.helsondavid.zikran",
     "packageName": "com.helsondavid.zikran",
-    "keywords": ["القرآن", "قرآن", "al-quran", "quran", "tajweed"],
+    "iconUrl": "https://xeodeveloper1.github.io/VEXOR-Company-Official-Website-/1797598600745.jpg",
+    "keywords": ["القرآن", "قرآن", "al-quran", "al quran", "quran", "tajweed"],
     "isOfficial": true,
     "autoOpen": false
   },
@@ -13,8 +14,10 @@
     "description": "Official portfolio, company info, and apps list.",
     "url": "https://xeodeveloper1.github.io/VEXOR-Company-Official-Website-/",
     "packageName": "",
-    "keywords": ["vexor", "vexor company", "ویجر", "xeodeveloper"],
+    "iconUrl": "https://xeodeveloper1.github.io/VEXOR-Company-Official-Website-/1797598600745.jpg",
+    "keywords": ["vexor", "vexor company", "ویکسر", "xeodeveloper"],
     "isOfficial": true,
     "autoOpen": false
   }
 ]
+
